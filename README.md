@@ -21,3 +21,6 @@ An Apps Script that highlights the row you have selected and restores its origin
 - One highlight record is kept per tab, so several people clicking at once can disturb each other's highlights.
 - While a row is highlighted, the highlight covers any color already on its cells; it returns when you leave.
 - Filling a cell with exactly `HIGHLIGHT_COLOR` while its row is highlighted is treated as part of the highlight.
+
+- <img width="1917" height="842" alt="image" src="https://github.com/user-attachments/assets/d353d386-e3ea-4f5a-b485-09c3a3febb0e" />
+
